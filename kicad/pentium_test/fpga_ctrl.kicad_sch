@@ -6,7 +6,7 @@
 	(paper "A3")
 	(title_block
 		(title "M8MBC-586 REV 0.1")
-		(date "2026-11-19")
+		(date "2026-11-21")
 		(rev "0.1")
 		(company "maniek86.xyz")
 		(comment 1 "CODENAME: DUNA RIVER")
@@ -15157,7 +15157,7 @@
 		)
 	)
 	(global_label "~{BRDY}"
-		(shape input)
+		(shape output)
 		(at 398.78 119.38 0)
 		(fields_autoplaced yes)
 		(effects
