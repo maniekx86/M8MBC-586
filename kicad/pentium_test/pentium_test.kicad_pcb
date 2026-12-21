@@ -49948,7 +49948,7 @@
 		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "capacitor")
 		(property "Reference" "C1015"
-			(at -6.49 -2.032 0)
+			(at -5.569 -0.444 0)
 			(layer "F.SilkS")
 			(uuid "e85028bd-85a2-4d4a-8676-4cabe1b8e1fe")
 			(effects
@@ -58165,7 +58165,7 @@
 		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "resistor")
 		(property "Reference" "R905"
-			(at -5.905 -1.778 90)
+			(at -5.905 -0.254 90)
 			(layer "F.SilkS")
 			(uuid "2d0fb79e-13ec-4789-bd85-d79118e40e75")
 			(effects
@@ -74258,7 +74258,7 @@
 		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "capacitor")
 		(property "Reference" "C1001"
-			(at -1.143 -1.651 0)
+			(at 1.143 -2.921 0)
 			(layer "F.SilkS")
 			(uuid "27ce608b-83f3-4a2c-b1db-a7cbeabe53a1")
 			(effects
@@ -79837,7 +79837,7 @@
 		(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "capacitor")
 		(property "Reference" "C902"
-			(at 5.969 -1.397 90)
+			(at 5.969 0.127 90)
 			(layer "F.SilkS")
 			(uuid "efb62a29-e02c-4a0e-b941-8e35a749d8ba")
 			(effects
@@ -93334,7 +93334,7 @@
 		(descr "Resistor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "resistor")
 		(property "Reference" "R1002"
-			(at 5.652 -1.453 0)
+			(at 6.287 0.071 0)
 			(layer "F.SilkS")
 			(uuid "ec5517f1-3d00-4bcd-99ae-6d16b90ccf3a")
 			(effects
@@ -157482,6 +157482,16 @@
 		(uuid "22673bc4-0b26-4727-997c-35df5c699d07")
 	)
 	(gr_line
+		(start 138.176 42.418)
+		(end 137.922 42.418)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "241f34ac-6eb8-47a6-a436-cbfe0aaeb415")
+	)
+	(gr_line
 		(start 149.479 141.732)
 		(end 149.479 139.954)
 		(stroke
@@ -157504,6 +157514,16 @@
 		(fill yes)
 		(layer "F.SilkS")
 		(uuid "25522527-720d-4f98-a915-7b5ac1d99306")
+	)
+	(gr_line
+		(start 140.208 40.767)
+		(end 140.208 39.624)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "2571a8be-72f9-462c-aa7a-05cd63787054")
 	)
 	(gr_line
 		(start 135.89 121.412)
@@ -158226,6 +158246,16 @@
 		(uuid "a659eecc-801e-4809-a9af-a9e4922c24ff")
 	)
 	(gr_line
+		(start 138.176 42.418)
+		(end 143.129 42.418)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "a6e88e0e-1e28-4b0a-8e85-47ecc3739ad2")
+	)
+	(gr_line
 		(start 134.62 256.54)
 		(end 136.525 258.445)
 		(stroke
@@ -158454,6 +158484,16 @@
 		)
 		(layer "F.SilkS")
 		(uuid "c6a29584-34c1-483b-8654-ab3c6cfdec5d")
+	)
+	(gr_line
+		(start 143.129 42.418)
+		(end 143.129 39.624)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "c75597fc-5a23-475c-a01f-496e73200a36")
 	)
 	(gr_rect
 		(start 176.53 50.673)
@@ -158698,6 +158738,16 @@
 		(uuid "e999fd50-7781-44e8-9b54-12024ba1c587")
 	)
 	(gr_line
+		(start 137.922 42.418)
+		(end 137.922 40.767)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "e9cb6ca3-3008-48be-a0fe-f0048200f762")
+	)
+	(gr_line
 		(start 130.683 111.125)
 		(end 127.381 111.125)
 		(stroke
@@ -158716,6 +158766,16 @@
 		)
 		(layer "F.SilkS")
 		(uuid "eca93ef8-af8d-4486-a37e-a0fc2713bf9c")
+	)
+	(gr_line
+		(start 137.922 40.767)
+		(end 140.208 40.767)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "ee035bb8-1159-4f65-9f58-46b3c8af8a06")
 	)
 	(gr_line
 		(start 159.893 146.939)
@@ -159590,7 +159650,7 @@
 			(justify right bottom)
 		)
 	)
-	(gr_text "REV 0.1"
+	(gr_text "REV 0.2"
 		(at 215.392 152.4 0)
 		(layer "F.SilkS")
 		(uuid "26157a05-bc20-466f-9f99-391c2565a917")
